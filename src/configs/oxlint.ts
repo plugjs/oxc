@@ -5,7 +5,6 @@ export default defineConfig({
   env: {
     builtin: true,
     es2024: true,
-    node: true,
   },
   options: {
     typeAware: true,

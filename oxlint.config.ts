@@ -11,5 +11,6 @@ if (process.env['__DISABLE_CONFIGS__']) {
 export default defineConfig({
   extends: [config],
   ignorePatterns: ['test/resources'],
-  env: { ...config.env }, // those don't seem to be copied over
+  // See: https://github.com/oxc-project/oxc/pull/20088/changes
+  env: { ...config.env },
 })

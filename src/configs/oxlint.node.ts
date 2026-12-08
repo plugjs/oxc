@@ -6,6 +6,7 @@ export default defineConfig({
   extends: [config],
   ignorePatterns: ['test/resources'],
   plugins: ['node'],
+  // See: https://github.com/oxc-project/oxc/pull/20088/changes
   env: { ...config.env, node: true },
 
   overrides: [
