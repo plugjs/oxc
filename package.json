@@ -1,6 +1,6 @@
 {
   "name": "@plugjs/oxc",
-  "version": "0.1.25",
+  "version": "0.1.26",
   "description": "OXLint and OXFmt support for PlugJS",
   "keywords": [
     "build",
@@ -62,17 +62,17 @@
     "transpile": "plug transpile"
   },
   "dependencies": {
-    "oxfmt": "^0.84.0",
-    "oxlint": "^1.99.0",
+    "oxfmt": "^0.85.0",
+    "oxlint": "^1.100.0",
     "oxlint-tsgolint": "^7.1.2000"
   },
   "devDependencies": {
-    "@plugjs/cov8": "^0.7.24",
-    "@plugjs/expect5": "^0.7.24",
-    "@plugjs/plug": "^0.7.24",
-    "@plugjs/typescript": "^0.7.24"
+    "@plugjs/cov8": "^0.7.25",
+    "@plugjs/expect5": "^0.7.25",
+    "@plugjs/plug": "^0.7.25",
+    "@plugjs/typescript": "^0.7.25"
   },
   "peerDependencies": {
-    "@plugjs/plug": "^0.7.24"
+    "@plugjs/plug": "^0.7.25"
   }
 }
